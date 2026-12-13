@@ -1,0 +1,7 @@
+# 训练器依赖（向量表脚本另需 numpy；tokenizer 已随仓库提供，无需 transformers）
+torch>=2.4
+tokenizers>=0.20
+numpy>=1.26
+safetensors>=0.4
+PyQt5>=5.15
+matplotlib>=3.8

@@ -1,0 +1,8 @@
+﻿FROM ./alphagpt64m-chat.gguf
+
+TEMPLATE """用户：{{ .Prompt }}
+助手："""
+
+PARAMETER stop "用户："
+PARAMETER temperature 0.7
+PARAMETER num_ctx 4096

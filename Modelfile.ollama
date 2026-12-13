@@ -1,4 +1,4 @@
-﻿FROM ./alphagpt64m-chat.gguf
+FROM ./AlphaZeroGPT-V1.0-f16.gguf
 
 TEMPLATE """用户：{{ .Prompt }}
 助手："""

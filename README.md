@@ -10,6 +10,13 @@ Alpha Zero GPT V1.0 是一个从零训练的小型 Llama 架构中文语言模�
 - 版本：v1.0（2026-12-13）
 - 许可证：MIT
 
+## 发布版
+
+| 版本 | 说明 |
+|---|---|
+| [v1.0](https://github.com/3577550194/Alpha-Zero-GPT-V1.0/releases/tag/v1.0) | Alpha Zero GPT V1.0（63.78M 中文 Llama，无固定回答）：safetensors + GGUF |
+| [LNN_test_2026121721](https://github.com/3577550194/Alpha-Zero-GPT-V1.0/releases/tag/LNN_test_2026121721) | liquid-lm-100k 实验版：100,140 参数纯液态神经网络（LNN，英文 TinyStories，500 词表） |
+
 ## 结构
 
 | 项 | 值 |
